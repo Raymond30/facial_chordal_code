@@ -228,7 +228,7 @@ Milestone 4:
         combined FR + chordal
 
 Milestone 5:
-    Add YALMIP + SeDuMi solve wrappers and diagnostics.
+    Add CVXPY + Clarabel solve wrappers and diagnostics.
 
 Milestone 6:
     Add tests comparing objective values and feasibility residuals on small examples.
