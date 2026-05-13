@@ -16,6 +16,12 @@ Use Python as the main implementation language.
 
 MATLAB may be used only through an optional wrapper for FRlib facial reduction. The main pipeline should not depend on MATLAB unless explicitly requested.
 
+When MATLAB is explicitly needed, use:
+
+    /Applications/MATLAB_R2024b.app/bin/matlab
+
+FRlib integration should remain optional and isolated behind the MATLAB wrapper.
+
 ## Python stack
 
 Prefer:

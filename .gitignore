@@ -17,6 +17,8 @@ dist/
 .venv/
 venv/
 env/
+.uv-cache/
+.external/
 
 # Local environment files
 .env

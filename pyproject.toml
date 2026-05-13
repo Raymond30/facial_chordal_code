@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Preprocessing tools for sparse and degenerate semidefinite programs."
 requires-python = ">=3.10"
 dependencies = [
+    "cvxpy",
     "numpy",
     "scipy",
 ]
